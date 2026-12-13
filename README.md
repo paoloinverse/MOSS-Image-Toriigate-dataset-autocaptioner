@@ -1,6 +1,14 @@
-WARNING: this is a project I initially started for the sake of testing the online Qwen harness, and also to test the captions style for MOSS. 
-It's vibe-coded, I really only supervised the specs, the debugging and "how to do this and that". I had Qwen 3.8 write down the plan and the first skeleton, then moved to unsloth-desktop and Qwen3.8-27b. 
-So this really qualifies as slop, shamefully enough. but this time I don't care, I wanted something to test the Qwen lineage for captioning, in order to see how much human supervision and cleaning the captions required. Turns out Qwen3.8-27B <= Qwen3.6-27b when it comes to vision. I was expecting that, honestly, Qwen3.8-27b is SO MUCH BETTER at coding that something else had to be sacrificed. It's ok. I also found out that Toriigate isn't bad at all, but Qwen3.6-27b sees the general picture at lot better. Neither of them is really perfect at captioning. I later found out the resolution was a limiting factor and tiling + thinking mode would have helped a lot. Further testing revealed what I was expecting: Qwen3.8-Flash-Next is superior to both, and also: all more or less show shortcomings when text is involved. This requires actual agentic work: captioning, in the end, isn't something that can be one-shotted with 100% accuracy. So, this code is just the proof of concept for one stage of dataset curation. 
+## Warning: I'm leaving this software here only for reference, its development is discontinued, I'm working on a much more advanced workflow right now. 
+
+WARNING: this is a project I initially started for the sake of testing some concepts I was rummaging about, automated captioning in natural language mostly, and to test Qwen and derived models. 
+My own summary: for image-understanding and captioning I suggest using Qwen3.8-Flash-Next. It's far superior to anything else that came before. The prompt has to be carefully trusted, also the prose style to use and what to caption must be carefully specified. For example, I wouldn't recommend captioning the story or inner thoughts, that is meaningless for image generation. The captions should be only about what is visible, acts included.  
+
+
+## Commentary 
+
+This really qualifies as slop, shamefully enough. It was planned via Qwen3.8 max online and coded via Qwen3.8-27b with me debugging and offering minimal assistance. But this time I don't care, I wanted something to test the Qwen lineage for captioning, in order to see how much human supervision and cleaning the captions required. Turns out Qwen3.8-27B <= Qwen3.6-27b when it comes to vision. I was expecting that, honestly, Qwen3.8-27b is SO MUCH BETTER at coding that something else had to be sacrificed. It's ok. I also found out that Toriigate isn't bad at all, but Qwen3.6-27b sees the general picture at lot better. Toriigate is a generation before Qwen3.6, after all. Neither of them is really perfect at captioning, that requires vast world knowledge. Further testing revealed what I was expecting: Qwen3.8-Flash-Next is superior to both, and also: all more or less show shortcomings when text is involved. This requires actual agentic work with tools: captioning, in the end, isn't something that can be one-shotted with 100% accuracy. So, this code is just the proof of concept for one stage of dataset curation. 
+
+
 
 # MOSS-Image-Toriigate-dataset-autocaptioner
 
